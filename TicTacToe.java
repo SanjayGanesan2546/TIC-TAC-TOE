@@ -1,5 +1,3 @@
-import java.util.Random;
-
 public class TicTacToe {
 
     public static void main(String[] args) {
@@ -20,27 +18,5 @@ public class TicTacToe {
             }
             System.out.println();
         }
-
-        // -------- UC2: Toss --------
-        Random random = new Random();
-        int toss = random.nextInt(2);
-
-        String currentPlayer;
-        char player1Symbol, player2Symbol;
-
-        if (toss == 0) {
-            currentPlayer = "Player 1";
-            player1Symbol = 'X';
-            player2Symbol = 'O';
-        } else {
-            currentPlayer = "Player 2";
-            player2Symbol = 'X';
-            player1Symbol = 'O';
-        }
-
-        System.out.println("\nToss Result:");
-        System.out.println(currentPlayer + " starts first!");
-        System.out.println("Player 1 Symbol: " + player1Symbol);
-        System.out.println("Player 2 Symbol: " + player2Symbol);
     }
 }
